@@ -1,5 +1,12 @@
 # Classes
 
+- [Bardo](#bardo)
+- [Clérigo](#clérigo)
+- [Guerreiro](#guerreiro)
+- [Ladrão](#ladrão)
+- [Mago](#mago)
+- [O Super Munchkin](#o-super-munchkin)
+
 ## Bardo
 
 ### Habilidades
@@ -24,16 +31,28 @@
 
 ### FAQ
 
-1. Quantas vezes o clérigo pode utilizar a habilidade Ressurreição?
-R:
+1. Como funciona a habilidade Ressurreição de um Clérigo?
+R: Quando um Clérigo for comprar uma carta aberta, podendo esta ser Tesouro ou
+Porta, ele poderá utilizar a habilidade Ressurreição para comprar a carta no
+topo da pilha de descartes do mesmo tipo de carta que ele iria comprar.
 
-2. Um clérigo pode utilizar a habilidade Ressurreição durante a fase "Abrir
+2. Um Clérigo pode utilizar a habilidade Ressurreição após ter comprado a carta?
+R: Pela descrição da carta, após ter comprado a carta, ele não poderá se
+arrepender e trocá-la pela carta no topo da pilha de descarte.
+
+3. Quantas vezes o Clérigo pode utilizar a habilidade Ressurreição?
+R: Não há restrições para a quantidade de vezes que um Clérigo pode utilizar
+sua habilidade em uma rodada, entretanto ele só pode utilizar esta habilidade
+quando for comprar uma carta aberta.
+
+4. Um Clérigo pode utilizar a habilidade Ressurreição durante a fase "Abrir
 uma Porta"?
-R:
+R: Sim, em se turno um Clérigo pode utilizar a sua habilidade para pegar a
+carta no topo da pilha de descartes de Porta, a fase procede normalmente.
 
 ## Guerreiro
 
-### Bonus da classe
+### Bônus da classe
 
 - Vence combates por empate;
 
@@ -57,9 +76,25 @@ R:
 
 ### FAQ
 
-1. Um ladrão pode usar a habilidade Roubo em um combate?
-2. Um ladrão pode usar a habilidade Roubo no nível 1?
-3. Quantas vezes o ladrão pode usar a habilidade Roubo em 1 rodada?
+1. Um Ladrão pode usar a habilidade Roubo em um combate?
+R: A regra diz que um ladrão não pode usar a habilidade Roubo quando um combate
+é iniciado.
+
+2. Um Ladrão pode usar a habilidade Roubo no nível 1?
+R: A descrição da carta não informa o limite de nível para uso da habilidade
+Roubo, portanto, sim, ele pode utilizar sua habilidade mesmo no nível 1, apenas
+lembre que ele deve descartar uma carta para usar sua habilidade.
+
+3. Quantas vezes o Ladrão pode usar a habilidade Roubo em 1 rodada?
+R: Não há restrições para que o ladrão use sua habilidade Roubo fora de um
+combate, portanto, ele poderá usar sua habilidade enquanto ele possuir cartas
+para descarte.
+
+4. O Ladrão pode roubar um escudeiro?
+R: Um ladrão pode roubar apenas itens pequenos, é considerado item qualquer
+carta que possua valor em peças de ouro, ou tenham o texto *SEM VALOR*, logo se
+um escudeiro possuir valor e não for caracterizado como grande, um ladrão
+poderá roubá-lo.
 
 ## Mago
 
@@ -74,7 +109,8 @@ R:
 
 ### FAQ
 
-1. Posso utilizar a habilidade Magia de Voo após jogar os dados?
+1. Um Mago pode usar a habilidade Magia de Voo após jogar os dados?
+R: Sim, isto faz parte da estratégia do jogo.
 
 ### Trivia
 
@@ -84,10 +120,16 @@ R:
 
 ## O Super Munchkin
 
-Com esta carta você poderá escolher entre:
-- Ter 2 classes e todas as suas vantagens e desvantagens, ou;
-- Ter 1 classe e receber apenas suas vantagens;
+A carta Super Munchkin só pode ser jogada quando o jogador tiver uma classe em
+jogo.
+
+Esta carta permite que o jogador escolha entre:
+- Ter 2 classes (Clérigo Guerreiro) e ter todas as vantagens e desvantagens
+  das 2 classes, ou;
+- Ter 1 classe (Super Ladrão) e receber apenas suas vantagens;
 
 Pela descrição da carta um jogador que optou por ter 2 classes:
-- poderá descartar ou substituir quaisquer uma de suas classes;
+- poderá descartar ou substituir qualquer uma de suas classes;
 - perderá a carta Super Munchkin apenas quando perder as 2 cartas de classe;
+- mesmo que tenha apenas 1 carta de classe, ainda sim receberá as desvantagens
+  dela;
