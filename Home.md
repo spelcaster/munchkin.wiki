@@ -1,1 +1,12 @@
-Welcome to the munchkin wiki!
+1. [Turno do Jogador](https://github.com/spelcaster/munchkin/wiki/Turno-do-Jogador)
+2. [Combate](https://github.com/spelcaster/munchkin/wiki/Combate)
+3. [Cartas](#)
+  1. [Equipamentos](https://github.com/spelcaster/munchkin/wiki/Equipamentos)
+  2. [Itens de Uso Único](https://github.com/spelcaster/munchkin/wiki/Itens-de-Uso-Unico)
+  3. [Maldições](https://github.com/spelcaster/munchkin/wiki/Maldicoes)
+  4. [Ampliadores de Monstro](https://github.com/spelcaster/munchkin/wiki/Ampliadores-de-Monstro)
+  5. [Monstros](https://github.com/spelcaster/munchkin/wiki/Monstros)
+  6. [Escudeiros](https://github.com/spelcaster/munchkin/wiki/Escudeiros)
+  7. [Montarias](https://github.com/spelcaster/munchkin/wiki/Montarias)
+  8. [Raças](https://github.com/spelcaster/munchkin/wiki/Racas)
+  9. [Classes](https://github.com/spelcaster/munchkin/wiki/Classes)
