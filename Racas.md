@@ -26,6 +26,7 @@
 ### FAQ
 
 1. Quantos níveis um elfo pode subir por ajudar num combate?
+
 R: Um elfo sobe 1 nível por monstro enfrentado no combate.
 
 ## Gnomo
@@ -44,11 +45,13 @@ R: Um elfo sobe 1 nível por monstro enfrentado no combate.
 
 1. Bônus e penalidades de um monstro utilizado a favor de um gnomo são
 contabilizados no combate?
+
 R: Na regra isto não fica claro, mas como o monstro estará no combate a seu
 favor acredito que bônus e penalidades não devam ser contabilizados.
 
 2. Um gnomo poderá utilizar sua habilidade de jogar um monstro a seu favor
 apenas em combates no seu turno?
+
 R: Não, de acordo com a descrição da habilidade ele poderá utilizar sua
 habilidade num combate, sendo seu turno ou não, também não é dito que um
 combate vencido utilizando esta habilidade faz com que um gnomo deixe de ganhar
@@ -64,6 +67,7 @@ os devidos níveis e tesouros.
 ### FAQ
 
 1. Um halfling só pode descartar uma carta que esteja na mão?
+
 R: Não, ele terá que descartar uma carta, não importa se esta carta esteja em
 jogo, ou em sua mão.
 
