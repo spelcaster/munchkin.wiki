@@ -1,5 +1,12 @@
 # Raças
 
+- [Anão](#anão)
+- [Elfo](#elfo)
+- [Gnomo](#gnomo)
+- [Halfling](#halfling)
+- [Orc](#orc)
+- [Mestiço](#o-mestiço)
+
 ## Anão
 
 ### Bônus da raça
@@ -43,8 +50,9 @@ favor acredito que bônus e penalidades não devam ser contabilizados.
 2. Um gnomo poderá utilizar sua habilidade de jogar um monstro a seu favor
 apenas em combates no seu turno?
 R: Não, de acordo com a descrição da habilidade ele poderá utilizar sua
-habilidade num combate, sendo seu turno ou não, também não é dito se um gnomo
-vencer utilizando esta habilidade deixará de ganhar nível e/ou tesouro.
+habilidade num combate, sendo seu turno ou não, também não é dito que um
+combate vencido utilizando esta habilidade faz com que um gnomo deixe de ganhar
+os devidos níveis e tesouros.
 
 ## Halfling
 
@@ -70,10 +78,15 @@ jogo, ou em sua mão.
 
 ## O Mestiço
 
-Com esta carta você poderá escolher entre:
-- Ter 2 raças e todas as suas vantagens e desvantagens, ou;
-- Ter 1 raça e receber apenas suas vantagens;
+A carta Mestiço só pode ser jogada quando o jogador tiver uma raça em jogo.
+
+Esta carta permite que o jogador escolha entre:
+- Ter 2 raças (meio-elfo e meio-anão... sim isto é possível) e ter todas as
+  vantagens e desvantagens das 2 raças, ou;
+- Ter 1 raça (meio-halfling) e receber apenas suas vantagens;
 
 Pela descrição da carta um jogador que optou por ter 2 raças:
-- poderá descartar ou substituir quaisquer uma das raças;
+- poderá descartar ou substituir qualquer uma das raças;
 - perderá a carta Mestiço apenas quando perder as 2 cartas de raça;
+- mesmo que tenha apenas 1 carta de raça, ainda sim receberá as desvantagens
+  dela;
